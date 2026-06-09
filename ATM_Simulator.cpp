@@ -24,8 +24,8 @@ int main()
                 cout << "1.Balance\n";
                 cout << "2.Deposite Amount\n";
                 cout << "3.Withdraw Amount\n";
-                cout << "4.Exit\n";
-                cout << "5.Change Pin\n";
+                cout << "4.Change Pin\n";
+                cout << "5.Exit\n";
                 cout << "Enter User Choice\n";
                 cin >> choice;
                 switch (choice)
@@ -67,9 +67,6 @@ int main()
                     }
                     break;
                 case 4:
-                    cout << "Thank you for using ATM\n";
-                    break;
-                case 5:
                     cout << "Enter the Current Pin" << endl;
                     cin >> previous_pin;
 
@@ -92,6 +89,9 @@ int main()
                     {
                         cout << "Incorrect Pin" << endl;
                     }
+                    break;
+                case 5:
+                    cout << "Thank you for using ATM\n";
                     break;
                 default:
                     cout << "Invalid Operation\n";
